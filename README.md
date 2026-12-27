@@ -209,28 +209,30 @@ Explore each topic by clicking the arrow. Expand the sections to view subtopics 
 
 </details>
 
-## Implementation and Practice
+## Topic Layout
 
-- Implement data structures and algorithms using Java.
-- Practice coding problems for each topic.
-- Write clean, readable, and maintainable code.
-- Analyze time and space complexity.
-- Improve logical thinking and problem-solving skills.
+Each topic folder is organized so I can revise concepts and practice problems in one place:
 
-## Practice Platforms
+- **Notes (`README.md`):** Concise explanations, intuition, and time/space complexity for the topic.
+- **Implementations (`.java`):** Clean data structure and algorithm code written from scratch.
+- **Mistakes & Edge Cases:** Common bugs, tricky inputs, and how they were resolved.
+- **Practice Links:** Curated LeetCode problems mapped to that topic to test understanding.
 
-- [LeetCode](https://leetcode.com/)
-- [GeeksforGeeks](https://www.geeksforgeeks.org/)
-- [HackerRank](https://www.hackerrank.com/)
+## Stack & Tooling
 
-## Technologies and Tools
-
-| Technology | Purpose |
+| Tool | Role |
 | --- | --- |
-| Java | Programming Language |
-| Visual Studio Code | Code Editor |
-| Git | Version Control |
-| GitHub | Code Hosting |
+| Java (JDK 17+ / 21+) | Implementation language |
+| Visual Studio Code & Eclipse | Code editors / IDEs |
+| Git & GitHub | Version control and hosting |
+
+## Status
+
+Active study log; checkboxes and topic links are updated as notes, solutions, and practice problems are completed.
+
+## Feedback
+
+Found a mistake in my notes, complexity analysis, or code? Feel free to open an issue or pull request—I'm documenting and improving as I go.
 
 ## Learning Progress
 
