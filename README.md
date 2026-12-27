@@ -223,7 +223,7 @@ Each topic folder is organized so I can revise concepts and practice problems in
 | Tool | Role |
 | --- | --- |
 | Java (JDK 17+ / 21+) | Implementation language |
-| Visual Studio Code & Eclipse | Code editors / IDEs |
+|  Eclipse | IDEs |
 | Git & GitHub | Version control and hosting |
 
 
