@@ -226,17 +226,14 @@ Each topic folder is organized so I can revise concepts and practice problems in
 | Visual Studio Code & Eclipse | Code editors / IDEs |
 | Git & GitHub | Version control and hosting |
 
-## Status
-
-Active study log; checkboxes and topic links are updated as notes, solutions, and practice problems are completed.
-
-## Feedback
-
-Found a mistake in my notes, complexity analysis, or code? Feel free to open an issue or pull request—I'm documenting and improving as I go.
 
 ## Learning Progress
 
 This repository is continuously updated with new concepts, Java implementations, and coding solutions. The roadmap provides a structured way to monitor completed topics and maintain consistent learning progress.
+
+## Feedback
+
+Found a mistake in my notes, complexity analysis, or code? Feel free to open an issue or pull request—I'm documenting and improving as I go.
 
 ---
 
