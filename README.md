@@ -1,19 +1,19 @@
 # Mastering DSA with Java
 
-A structured learning repository focused on understanding Data Structures and Algorithms, implementing concepts using Java, and developing problem-solving skills through consistent practice.
+A structured learning repository dedicated to Data Structures and Algorithms using Java, with a focus on concept clarity, practical implementation, and problem-solving.
 
 ## About This Repository
 
-This repository documents my learning journey in **Data Structures and Algorithms (DSA) using Java**.
+This repository documents my learning journey in Data Structures and Algorithms (DSA) using Java.
 
-The primary focus is on building a strong foundation in DSA, understanding important concepts, implementing algorithms, and solving coding problems. It serves as a structured reference for learning, practicing, and tracking progress.
+It covers fundamental and advanced DSA concepts, Java implementations, and coding practice. The goal is to strengthen problem-solving skills, understand algorithm efficiency, and build a strong foundation for technical interviews.
 
 ## Learning Roadmap
 
-The roadmap is organized by topics. Click the arrow to expand each topic and view its subtopics. Use the checkboxes to track completed topics.
+Explore each topic by clicking the arrow. Expand the sections to view subtopics and use the checkboxes to track your learning progress.
 
-\<details>
-\<summary>01. DSA Fundamentals\</summary>
+<details>
+<summary><strong>01. DSA Fundamentals</strong></summary>
 
 - [ ] Introduction to Data Structures and Algorithms
 - [ ] Types of Data Structures
@@ -21,10 +21,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Problem-Solving Approach
 - [ ] Java Collections Overview
 
-\</details>
+</details>
 
-\<details>
-\<summary>02. Complexity Analysis\</summary>
+<details>
+<summary><strong>02. Complexity Analysis</strong></summary>
 
 - [ ] Time Complexity
 - [ ] Space Complexity
@@ -32,10 +32,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Best, Average and Worst Case Analysis
 - [ ] Complexity Analysis of Algorithms
 
-\</details>
+</details>
 
-\<details>
-\<summary>03. Arrays\</summary>
+<details>
+<summary><strong>03. Arrays</strong></summary>
 
 - [ ] Introduction to Arrays
 - [ ] Array Operations
@@ -46,10 +46,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Prefix Sum
 - [ ] Multidimensional Arrays
 
-\</details>
+</details>
 
-\<details>
-\<summary>04. Strings\</summary>
+<details>
+<summary><strong>04. Strings</strong></summary>
 
 - [ ] String Fundamentals
 - [ ] String Operations
@@ -58,10 +58,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Pattern Matching
 - [ ] StringBuilder and StringBuffer
 
-\</details>
+</details>
 
-\<details>
-\<summary>05. Recursion and Backtracking\</summary>
+<details>
+<summary><strong>05. Recursion and Backtracking</strong></summary>
 
 - [ ] Recursion Fundamentals
 - [ ] Recursive Problems
@@ -70,19 +70,20 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Subsets and Subsequences
 - [ ] Permutations and Combinations
 
-\</details>
+</details>
 
-\<details> \<summary>06. Searching Algorithms\</summary>
+<details>
+<summary><strong>06. Searching Algorithms</strong></summary>
 
 - [ ] Linear Search
 - [ ] Binary Search
 - [ ] Binary Search Variations
 - [ ] Binary Search on Answer
 
-\</details>
+</details>
 
-\<details>
-\<summary>07. Sorting Algorithms\</summary>
+<details>
+<summary><strong>07. Sorting Algorithms</strong></summary>
 
 - [ ] Bubble Sort
 - [ ] Selection Sort
@@ -92,10 +93,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Counting Sort
 - [ ] Heap Sort
 
-\</details>
+</details>
 
-\<details>
-\<summary>08. Linked Lists\</summary>
+<details>
+<summary><strong>08. Linked Lists</strong></summary>
 
 - [ ] Singly Linked List
 - [ ] Doubly Linked List
@@ -104,10 +105,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Reversal of Linked List
 - [ ] Fast and Slow Pointer Technique
 
-\</details>
+</details>
 
-\<details>
-\<summary>09. Stacks and Queues\</summary>
+<details>
+<summary><strong>09. Stacks and Queues</strong></summary>
 
 - [ ] Stack
 - [ ] Queue
@@ -117,9 +118,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Monotonic Stack
 - [ ] Stack and Queue Applications
 
-\</details>
+</details>
 
-\<details> \<summary>10. Hashing\</summary>
+<details>
+<summary><strong>10. Hashing</strong></summary>
 
 - [ ] Hashing Fundamentals
 - [ ] HashMap
@@ -128,10 +130,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Collision Handling
 - [ ] Hashing-Based Problems
 
-\</details>
+</details>
 
-\<details>
-\<summary>11. Trees and Binary Search Trees\</summary>
+<details>
+<summary><strong>11. Trees and Binary Search Trees</strong></summary>
 
 - [ ] Tree Fundamentals
 - [ ] Binary Trees
@@ -141,10 +143,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Lowest Common Ancestor
 - [ ] Balanced Binary Trees
 
-\</details>
+</details>
 
-\<details>
-\<summary>12. Heaps\</summary>
+<details>
+<summary><strong>12. Heaps</strong></summary>
 
 - [ ] Heap Fundamentals
 - [ ] Min Heap
@@ -154,9 +156,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Priority Queue
 - [ ] Top K Problems
 
-\</details>
+</details>
 
-\<details> \<summary>13. Graphs\</summary>
+<details>
+<summary><strong>13. Graphs</strong></summary>
 
 - [ ] Graph Fundamentals
 - [ ] Graph Representation
@@ -167,10 +170,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Minimum Spanning Tree
 - [ ] Topological Sorting
 
-\</details>
+</details>
 
-\<details>
-\<summary>14. Greedy Algorithms\</summary>
+<details>
+<summary><strong>14. Greedy Algorithms</strong></summary>
 
 - [ ] Greedy Fundamentals
 - [ ] Activity Selection
@@ -178,10 +181,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Job Scheduling
 - [ ] Greedy Problem Solving
 
-\</details>
+</details>
 
-\<details>
-\<summary>15. Dynamic Programming\</summary>
+<details>
+<summary><strong>15. Dynamic Programming</strong></summary>
 
 - [ ] Introduction to Dynamic Programming
 - [ ] Memoization
@@ -192,9 +195,10 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Longest Common Subsequence
 - [ ] Longest Increasing Subsequence
 
-\</details>
+</details>
 
-\<details> \<summary>16. Advanced Algorithms\</summary>
+<details>
+<summary><strong>16. Advanced Algorithms</strong></summary>
 
 - [ ] Trie
 - [ ] Disjoint Set Union (DSU)
@@ -203,15 +207,15 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 - [ ] Bit Manipulation
 - [ ] Advanced Problem-Solving Techniques
 
-\</details>
+</details>
 
 ## Implementation and Practice
 
-- Implement DSA concepts using Java.
-- Write clean, readable, and structured code.
-- Practice problems based on each topic.
+- Implement data structures and algorithms using Java.
+- Practice coding problems for each topic.
+- Write clean, readable, and maintainable code.
 - Analyze time and space complexity.
-- Improve problem-solving skills through regular practice.
+- Improve logical thinking and problem-solving skills.
 
 ## Practice Platforms
 
@@ -221,16 +225,17 @@ The roadmap is organized by topics. Click the arrow to expand each topic and vie
 
 ## Technologies and Tools
 
-- **Language:** Java
-- **IDE / Editor:** Visual Studio Code
-- **Version Control:** Git
-- **Repository Hosting:** GitHub
+| Technology | Purpose |
+| --- | --- |
+| Java | Programming Language |
+| Visual Studio Code | Code Editor |
+| Git | Version Control |
+| GitHub | Code Hosting |
 
 ## Learning Progress
 
-This repository is continuously updated as I explore new concepts, implement algorithms, and solve coding problems. The roadmap and checklists help track my learning progress and maintain consistency.
+This repository is continuously updated with new concepts, Java implementations, and coding solutions. The roadmap provides a structured way to monitor completed topics and maintain consistent learning progress.
 
 ---
 
-**Learning | Implementing | Practicing | Improving**
-
+Learning | Implementing | Practicing | Improving
