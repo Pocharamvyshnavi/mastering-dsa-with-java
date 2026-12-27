@@ -15,7 +15,7 @@ Explore each topic by clicking the arrow. Expand the sections to view subtopics 
 <details>
 <summary><strong>01. DSA Fundamentals</strong></summary>
 
-- [x] Introduction to Data Structures and Algorithms
+- [ ] Introduction to Data Structures and Algorithms
 - [ ] Types of Data Structures
 - [ ] Types of Algorithms
 - [ ] Problem-Solving Approach
