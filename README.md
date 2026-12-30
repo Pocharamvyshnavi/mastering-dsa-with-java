@@ -1,14 +1,12 @@
-# Mastering DSA with Java
+# ☕ Mastering DSA with Java
 
 A structured learning repository dedicated to Data Structures and Algorithms using Java, with a focus on concept clarity, practical implementation, and problem-solving.
 
 ## About This Repository
 
-This repository documents my learning journey in Data Structures and Algorithms (DSA) using Java.
+This repository documents my learning journey in Data Structures and Algorithms (DSA) using Java. It covers fundamental and advanced DSA concepts, Java implementations, and coding practice to strengthen problem-solving skills, understand algorithm efficiency, and build a strong foundation for technical interviews.
 
-It covers fundamental and advanced DSA concepts, Java implementations, and coding practice. The goal is to strengthen problem-solving skills, understand algorithm efficiency, and build a strong foundation for technical interviews.
-
-## Learning Roadmap
+## 🗺️ Learning Roadmap
 
 Explore each topic by clicking the arrow. Expand the sections to view subtopics and use the checkboxes to track your learning progress.
 
@@ -208,3 +206,32 @@ Explore each topic by clicking the arrow. Expand the sections to view subtopics 
 - [ ] Advanced Problem-Solving Techniques
 
 </details>
+
+## 📂 Topic Layout
+
+Each topic folder is organized so I can revise concepts and practice problems in one place:
+
+- **Notes (`README.md`):** Concise explanations, intuition, and time/space complexity for the topic.
+- **Implementations (`.java`):** Clean data structure and algorithm code written from scratch.
+- **Mistakes & Edge Cases:** Common bugs, tricky inputs, and how they were resolved.
+- **Practice Links:** Planned LeetCode problem links mapped to each topic as I complete them.
+
+## 🛠️ Stack & Tooling
+
+| Tool | Role |
+| --- | --- |
+| Java (JDK 17+ / 21+) | Implementation language |
+| Eclipse | IDE |
+| Git & GitHub | Version control and hosting |
+
+## 📌 Learning Progress
+
+This repository is continuously updated with new concepts, Java implementations, and coding solutions. The roadmap provides a structured way to monitor completed topics and maintain consistent learning progress.
+
+## 💬 Feedback
+
+Found a mistake in my notes, complexity analysis, or code? Feel free to open an issue or pull request—I'm documenting and improving as I go.
+
+---
+
+Learning | Implementing | Practicing | Improving
